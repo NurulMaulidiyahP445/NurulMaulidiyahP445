@@ -1,16 +1,18 @@
-## Hi there 👋
+### Halo, saya Nurul Maulidiyah Putri! 👋
 
-<!--
-**NurulMaulidiyahP445/NurulMaulidiyahP445** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya adalah mahasiswa Rekayasa Perangkat Lunak Aplikasi yang memiliki ketertarikan mendalam pada bidang **UI/UX Design** dan **Frontend Development**. Saya fokus merancang antarmuka digital yang intuitif, estetis, dan berpusat pada pengguna (*user-centered*).
 
-Here are some ideas to get you started:
+🎯 **Target Karier:** UI/UX Designer / Product Designer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Skills & Tools
+* **UI/UX Design:** Figma, Wireframing, Prototyping, User Research, Design System, Usability Testing
+* **Visual & Graphic:** Canva, Interactive Components
+* **Frontend (Design Implementation):** HTML5, CSS
+
+---
+
+### 📫 Mari Terhubung!
+* **LinkedIn:** [Nurul Maulidiyah Putri](www.linkedin.com/in/nurul-maulidiyah-putri-b6baab426)
+* **Portfolio / Figma:** [https://www.figma.com/design/nJBqNucvHZXgDg055G06cL/Untitled?node-id=1-8&t=YXt3hrsaDuCQqGat-1]
